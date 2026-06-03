@@ -1,0 +1,13 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '5001';
+process.env.API_VERSION = 'v1';
+process.env.APP_NAME = 'TaskManager Test';
+process.env.CLIENT_URL = 'http://localhost:5173';
+process.env.MONGODB_URI = 'mongodb://localhost:27017/taskmanager-test';
+process.env.REDIS_HOST = 'localhost';
+process.env.REDIS_PORT = '6379';
+process.env.JWT_ACCESS_SECRET = 'test-access-secret-minimum-32-characters';
+process.env.JWT_REFRESH_SECRET = 'test-refresh-secret-minimum-32-characters';
+process.env.CORS_ORIGINS = 'http://localhost:5173';
+process.env.LOG_LEVEL = 'error';
+process.env.MONGOMS_DOWNLOAD_DIR = `${process.cwd()}/.cache/mongodb-binaries`;

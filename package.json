@@ -1,0 +1,23 @@
+{
+  "name": "taskmanagerai",
+  "version": "1.0.0",
+  "description": "Enterprise SaaS platform combining project management, sprint/task tracking, ticketing, HR operations, real-time chat, workflow automation, and analytics.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report playwright-report",
+    "test:e2e:run-and-report": "playwright test && node scripts/print-playwright-reports.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
